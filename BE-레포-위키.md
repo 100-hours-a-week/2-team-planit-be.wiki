@@ -1,2 +1,2 @@
-- API 문서: [BE API 문서](https://github.com/your-org/backend-repo/wiki/API-Docs)
-- DB 설계: [BE DB 설계](https://github.com/your-org/backend-repo/wiki/Database-Schema)
+- API 문서: [BE API 문서](https://docs.google.com/spreadsheets/d/1piMuSnazdPRsG4V_kLcYimDGz1uQqhjpvcoxWEU_TlE/edit?gid=1878554884#gid=1878554884)
+- DB 설계: [BE DB 설계](https://www.erdcloud.com/d/NYSvZB9ddrYWwsXyB)
