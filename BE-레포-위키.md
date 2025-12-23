@@ -1,0 +1,2 @@
+- API 문서: [BE API 문서](https://github.com/your-org/backend-repo/wiki/API-Docs)
+- DB 설계: [BE DB 설계](https://github.com/your-org/backend-repo/wiki/Database-Schema)
